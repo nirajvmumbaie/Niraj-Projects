@@ -1,0 +1,81 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Niraj\\Desktop\\TutorConnect\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0622F246-2806-46CC-9124-85943CBFDB05}|TutorConnect\\TutorConnect.csproj|c:\\users\\niraj\\desktop\\tutorconnect\\tutorconnect\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{0622F246-2806-46CC-9124-85943CBFDB05}|TutorConnect\\TutorConnect.csproj|solutionrelative:tutorconnect\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0622F246-2806-46CC-9124-85943CBFDB05}|TutorConnect\\TutorConnect.csproj|C:\\Users\\Niraj\\Desktop\\TutorConnect\\tutorconnect\\tutorlogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{0622F246-2806-46CC-9124-85943CBFDB05}|TutorConnect\\TutorConnect.csproj|solutionrelative:tutorconnect\\tutorlogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0622F246-2806-46CC-9124-85943CBFDB05}|TutorConnect\\TutorConnect.csproj|C:\\Users\\Niraj\\Desktop\\TutorConnect\\tutorconnect\\studentsession.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{0622F246-2806-46CC-9124-85943CBFDB05}|TutorConnect\\TutorConnect.csproj|solutionrelative:tutorconnect\\studentsession.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentSession.aspx",
+              "DocumentMoniker": "C:\\Users\\Niraj\\Desktop\\TutorConnect\\TutorConnect\\StudentSession.aspx",
+              "RelativeDocumentMoniker": "TutorConnect\\StudentSession.aspx",
+              "ToolTip": "C:\\Users\\Niraj\\Desktop\\TutorConnect\\TutorConnect\\StudentSession.aspx",
+              "RelativeToolTip": "TutorConnect\\StudentSession.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-04T07:23:29.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TutorLogin.aspx",
+              "DocumentMoniker": "C:\\Users\\Niraj\\Desktop\\TutorConnect\\TutorConnect\\TutorLogin.aspx",
+              "RelativeDocumentMoniker": "TutorConnect\\TutorLogin.aspx",
+              "ToolTip": "C:\\Users\\Niraj\\Desktop\\TutorConnect\\TutorConnect\\TutorLogin.aspx",
+              "RelativeToolTip": "TutorConnect\\TutorLogin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-04T06:34:33.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\Niraj\\Desktop\\TutorConnect\\TutorConnect\\Default.aspx",
+              "RelativeDocumentMoniker": "TutorConnect\\Default.aspx",
+              "ToolTip": "C:\\Users\\Niraj\\Desktop\\TutorConnect\\TutorConnect\\Default.aspx",
+              "RelativeToolTip": "TutorConnect\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-04T03:32:18.206Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
